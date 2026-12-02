@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,709 · **Forks**: 762 · **Open issues**: 2,872 · **Contributors**: 355
+- **Stars**: 9,714 · **Forks**: 762 · **Open issues**: 2,872 · **Contributors**: 355
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 4 | 20 | 0 | 11 | 2 |
-| last60d | 2026-10-02 | 1 | 28 | 31 | 4 | 15 | 31 |
-| 90d | 2026-09-02 | 1 | 43 | 32 | 5 | 15 | 48 |
-| last180d | 2026-06-04 | 4 | 98 | 37 | 15 | 19 | 114 |
-| 360d | 2025-12-06 | 26 | 427 | 39 | 102 | 36 | 906 |
-| last720d | 2024-12-11 | 35 | 506 | 39 | 194 | 39 | 1179 |
+| 30d | 2026-11-02 | 0 | 2 | 20 | 0 | 10 | 2 |
+| last60d | 2026-10-03 | 1 | 28 | 31 | 4 | 15 | 31 |
+| 90d | 2026-09-03 | 1 | 43 | 31 | 5 | 15 | 48 |
+| last180d | 2026-06-05 | 4 | 98 | 37 | 15 | 19 | 114 |
+| 360d | 2025-12-07 | 26 | 427 | 39 | 102 | 36 | 906 |
+| last720d | 2024-12-12 | 35 | 505 | 39 | 194 | 39 | 1178 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for xonsh lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:30:33Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:24:47Z._
