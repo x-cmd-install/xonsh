@@ -14,11 +14,11 @@ x install xonsh
 
 ## Code insight
 
-Total: **133,948** lines of code across **445** files in the top 5 languages.
+Total: **134,002** lines of code across **446** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 90,573 | 7,764 | 18,170 | 343 |
+| Python | 90,627 | 7,770 | 18,180 | 344 |
 | Css | 23,617 | 467 | 2,968 | 23 |
 | ReStructuredText | 9,587 | 0 | 3,603 | 53 |
 | Svg | 8,697 | 5 | 2 | 6 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.25.0` (2026-10-22)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-11
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 9,718 · **Forks**: 763 · **Open issues**: 2,872 · **Contributors**: 355
+- **Stars**: 9,716 · **Forks**: 763 · **Open issues**: 2,872 · **Contributors**: 355
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 3103 · **Open PRs**: 39 · **Closed issues**: 2794 · **Open issues**: 78 · **Commits**: 12010
+- **Releases**: 147 · **Merged PRs**: 3107 · **Open PRs**: 36 · **Closed issues**: 2794 · **Open issues**: 78 · **Commits**: 12014
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 4 | 16 | 1 | 7 | 8 |
-| last60d | 2026-10-11 | 1 | 25 | 27 | 4 | 14 | 32 |
-| 90d | 2026-09-11 | 1 | 42 | 30 | 5 | 14 | 51 |
-| last180d | 2026-06-13 | 4 | 95 | 36 | 15 | 18 | 115 |
-| 360d | 2025-12-15 | 23 | 415 | 38 | 99 | 34 | 861 |
-| last720d | 2024-12-20 | 35 | 508 | 38 | 189 | 38 | 1180 |
+| 30d | 2026-11-11 | 0 | 8 | 11 | 1 | 7 | 13 |
+| last60d | 2026-10-12 | 1 | 28 | 24 | 4 | 13 | 37 |
+| 90d | 2026-09-12 | 1 | 46 | 27 | 5 | 14 | 56 |
+| last180d | 2026-06-14 | 4 | 98 | 33 | 14 | 18 | 120 |
+| 360d | 2025-12-16 | 23 | 418 | 35 | 97 | 33 | 866 |
+| last720d | 2024-12-21 | 35 | 512 | 35 | 189 | 38 | 1184 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for xonsh lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:39:53Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:26:14Z._
