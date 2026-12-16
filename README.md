@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 3108 · **Open PRs**: 37 · **Closed issues**: 2794 · **Open issues**: 78 · **Commits**: 12015
+- **Releases**: 147 · **Merged PRs**: 3108 · **Open PRs**: 38 · **Closed issues**: 2794 · **Open issues**: 78 · **Commits**: 12015
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 8 | 10 | 0 | 7 | 12 |
-| last60d | 2026-10-16 | 1 | 28 | 25 | 3 | 13 | 31 |
-| 90d | 2026-09-16 | 1 | 41 | 28 | 5 | 14 | 50 |
-| last180d | 2026-06-18 | 4 | 97 | 34 | 14 | 18 | 116 |
-| 360d | 2025-12-20 | 22 | 415 | 36 | 94 | 31 | 850 |
-| last720d | 2024-12-25 | 35 | 511 | 36 | 188 | 38 | 1185 |
+| 30d | 2026-11-16 | 0 | 6 | 11 | 0 | 7 | 12 |
+| last60d | 2026-10-17 | 1 | 27 | 26 | 3 | 13 | 31 |
+| 90d | 2026-09-17 | 1 | 41 | 29 | 5 | 14 | 50 |
+| last180d | 2026-06-19 | 4 | 96 | 35 | 13 | 18 | 116 |
+| 360d | 2025-12-21 | 22 | 414 | 37 | 94 | 31 | 850 |
+| last720d | 2024-12-26 | 35 | 511 | 37 | 188 | 38 | 1185 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for xonsh lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:35:58Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:41:06Z._
