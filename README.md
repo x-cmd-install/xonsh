@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,720 · **Forks**: 765 · **Open issues**: 2,872 · **Contributors**: 355
+- **Stars**: 9,722 · **Forks**: 765 · **Open issues**: 2,872 · **Contributors**: 355
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 6 | 9 | 0 | 6 | 12 |
-| last60d | 2026-10-19 | 1 | 24 | 26 | 3 | 11 | 31 |
-| 90d | 2026-09-19 | 1 | 41 | 29 | 5 | 14 | 50 |
-| last180d | 2026-06-21 | 4 | 95 | 35 | 13 | 18 | 116 |
-| 360d | 2025-12-23 | 22 | 412 | 37 | 94 | 31 | 850 |
-| last720d | 2024-12-28 | 35 | 511 | 37 | 188 | 38 | 1185 |
+| 30d | 2026-11-19 | 0 | 6 | 9 | 0 | 5 | 12 |
+| last60d | 2026-10-20 | 1 | 24 | 24 | 3 | 10 | 31 |
+| 90d | 2026-09-20 | 1 | 40 | 29 | 5 | 14 | 50 |
+| last180d | 2026-06-22 | 4 | 93 | 34 | 13 | 18 | 116 |
+| 360d | 2025-12-24 | 22 | 412 | 37 | 93 | 31 | 850 |
+| last720d | 2024-12-29 | 35 | 511 | 37 | 188 | 38 | 1185 |
 
 ## Release assets
 
@@ -71,6 +71,25 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [xonsh-x86_64.AppImage](https://github.com/xonsh/xonsh/releases/download/0.25.0/xonsh-x86_64.AppImage) | 28.5 MiB | `other` |
 | [xonsh-x86_64.AppImage.sha256](https://github.com/xonsh/xonsh/releases/download/0.25.0/xonsh-x86_64.AppImage.sha256) | 88 B | `other` |
+
+## Distribution status
+
+Reported by **70** distros on [repology.org](https://repology.org/project/xonsh). **12** are ✅ on the latest upstream release, **52** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.24.0` | ⚠️ outdated |
+| Debian 14 | `0.24.0` | ⚠️ outdated |
+| Debian 13 | `0.19.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.22.3` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.14.4` | ⚠️ outdated |
+| Arch | `0.25.0` | ✅ latest |
+| Homebrew | `0.25.0` | ✅ latest |
+| Fedora rawhide | `0.24.1` | ⚠️ outdated |
+| Nix unstable | `0.25.0` | ✅ latest |
+| Void | `0.23.1` | ⚠️ outdated |
+| Alpine edge | `0.23.6` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.24.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -81,4 +100,4 @@ Install metadata for xonsh lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:28:15Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:17:35Z._
