@@ -1,14 +1,59 @@
+- repo: deepin_25
+  subrepo: main
+  srcname: xonsh
+  binnames:
+    - xonsh
+    - xonsh-doc
+  visiblename: xonsh
+  version: 0.15.1
+  origversion: 0.15.1+dfsg-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - gordon@chronitis.net
+  categories:
+    - shells
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: xonsh
+  binnames:
+    - xonsh
+    - xonsh-doc
+  visiblename: xonsh
+  version: 0.9.25
+  origversion: 0.9.25+dfsg-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - gordon@chronitis.net
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: xonsh
+  binnames:
+    - xonsh
+    - xonsh-doc
+  visiblename: xonsh
+  version: 0.24.0
+  origversion: 0.24.0+dfsg-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - gordon@chronitis.net
+  categories:
+    - misc
 - repo: alpine_edge
   subrepo: testing
   srcname: xonsh
   binname: xonsh
   visiblename: xonsh
-  version: 0.22.8
-  origversion: 0.22.8-r0
+  version: 0.23.6
+  origversion: 0.23.6-r0
   status: outdated
   summary: Python-powered, full-featured and cross-platform shell
   maintainers:
-    - donoban@riseup.net
+    - fallback-mnt-alpine@repology
   licenses:
     - BSD-2-Clause
 - repo: alpine_edge
@@ -16,12 +61,12 @@
   srcname: xonsh
   binname: xonsh-pyc
   visiblename: xonsh-pyc
-  version: 0.22.8
-  origversion: 0.22.8-r0
+  version: 0.23.6
+  origversion: 0.23.6-r0
   status: outdated
   summary: Precompiled Python bytecode for xonsh
   maintainers:
-    - donoban@riseup.net
+    - fallback-mnt-alpine@repology
   licenses:
     - BSD-2-Clause
 - repo: aosc
@@ -115,21 +160,6 @@
     - gordon@chronitis.net
   categories:
     - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: xonsh
-  binnames:
-    - xonsh
-    - xonsh-doc
-  visiblename: xonsh
-  version: 0.19.4
-  origversion: 0.19.4+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - gordon@chronitis.net
-  categories:
-    - misc
 - repo: debian_14
   subrepo: forky/main
   srcname: xonsh
@@ -175,65 +205,6 @@
     - gordon@chronitis.net
   categories:
     - misc
-- repo: deepin_25
-  subrepo: main
-  srcname: xonsh
-  binnames:
-    - xonsh
-    - xonsh-doc
-  visiblename: xonsh
-  version: 0.15.1
-  origversion: 0.15.1+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - gordon@chronitis.net
-  categories:
-    - shells
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: xonsh
-  binnames:
-    - xonsh
-    - xonsh-doc
-  visiblename: xonsh
-  version: 0.9.25
-  origversion: 0.9.25+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - gordon@chronitis.net
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: xonsh
-  binnames:
-    - xonsh
-    - xonsh-doc
-  visiblename: xonsh
-  version: 0.24.0
-  origversion: 0.24.0+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - gordon@chronitis.net
-  categories:
-    - misc
-- repo: fedora_39
-  subrepo: release
-  srcname: xonsh
-  binnames:
-    - xonsh
-  visiblename: xonsh
-  version: 0.14.1
-  origversion: 0.14.1-1.fc39
-  status: outdated
-  summary: A general purpose, Python-ish shell
-  licenses:
-    - BSD-2-Clause and MIT
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: xonsh
@@ -399,9 +370,9 @@
 - repo: haikuports_master
   srcname: app-shells/xonsh
   visiblename: app-shells/xonsh
-  version: 0.14.1
+  version: 0.25.0
   origversion: null
-  status: outdated
+  status: newest
   categories:
     - app-shells
 - repo: homebrew
@@ -525,21 +496,6 @@
     - samlukeyes123@gmail.com
   licenses:
     - BSD-3-Clause
-- repo: raspbian_testing
-  subrepo: main
-  srcname: xonsh
-  binnames:
-    - xonsh
-    - xonsh-doc
-  visiblename: xonsh
-  version: 0.24.0
-  origversion: 0.24.0+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - gordon@chronitis.net
-  categories:
-    - misc
 - repo: nix_stable_26_05
   srcname: xonsh
   visiblename: xonsh
@@ -549,6 +505,18 @@
   summary: Python-powered shell
   maintainers:
     - samlukeyes123@gmail.com
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_26_11
+  srcname: xonsh
+  visiblename: xonsh
+  version: 0.25.0
+  origversion: null
+  status: newest
+  summary: Python-powered shell
+  maintainers:
+    - samlukeyes123@gmail.com
+    - infinidoge@inx.moe
   licenses:
     - BSD-3-Clause
 - repo: nix_unstable
@@ -595,7 +563,7 @@
     - xonsh-doc
   visiblename: xonsh
   version: 0.24.0
-  origversion: 0.24.0-1.1
+  origversion: 0.24.0-1.2
   status: outdated
   summary: A general purpose, Python-powered shell
   licenses:
@@ -616,17 +584,6 @@
     - BSD-2-Clause AND BSD-3-Clause
   categories:
     - Development/Languages/Python
-- repo: parabola
-  subrepo: extra
-  srcname: xonsh
-  binname: xonsh
-  visiblename: xonsh
-  version: 0.25.0
-  origversion: 0.25.0-1
-  status: newest
-  summary: A python-powered shell. Full-featured and cross-platform.
-  licenses:
-    - BSD-2-Clause
 - repo: pardus_21
   subrepo: main
   srcname: xonsh
@@ -708,22 +665,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - shells
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: xonsh
-  binnames:
-    - xonsh
-    - xonsh-doc
-  visiblename: xonsh
-  version: 0.8.10
-  origversion: 0.8.10+dfsg-1
-  status: outdated
-  maintainers:
-    - python-modules-team@lists.alioth.debian.org
-    - barry@debian.org
-    - gordon@chronitis.net
-  categories:
-    - shells
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: xonsh
@@ -763,6 +704,36 @@
   visiblename: xonsh
   version: 0.13.4
   origversion: 0.13.4+dfsg-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - gordon@chronitis.net
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: xonsh
+  binnames:
+    - xonsh
+    - xonsh-doc
+  visiblename: xonsh
+  version: 0.19.4
+  origversion: 0.19.4+dfsg-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - gordon@chronitis.net
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: xonsh
+  binnames:
+    - xonsh
+    - xonsh-doc
+  visiblename: xonsh
+  version: 0.24.0
+  origversion: 0.24.0+dfsg-1
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
