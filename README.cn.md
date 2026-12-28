@@ -26,7 +26,7 @@ x install xonsh
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.9 / 10**
+总评分: **4.8 / 10**
 
 评分最低的几项:
 
@@ -43,27 +43,27 @@ x install xonsh
 ## 发布
 
 - **最新版本**: `0.25.0` (2026-10-22)
-- **最近提交**: 2026-12-15
+- **最近提交**: 2026-12-27
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 9,725 · **Fork**: 771 · **开放 issue**: 2,876 · **贡献者**: 355
+- **Star**: 9,728 · **Fork**: 773 · **开放 issue**: 2,877 · **贡献者**: 355
 
 ## 累计统计
 
-- **发布数**: 147 · **已合并 PR**: 3108 · **开放 PR**: 53 · **已关闭 issue**: 2794 · **开放 issue**: 82 · **提交数**: 12015
+- **发布数**: 147 · **已合并 PR**: 3109 · **开放 PR**: 55 · **已关闭 issue**: 2794 · **开放 issue**: 83 · **提交数**: 12016
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 6 | 23 | 0 | 7 | 12 |
-| last60d | 2026-10-27 | 0 | 16 | 33 | 2 | 14 | 21 |
-| 90d | 2026-09-27 | 1 | 38 | 44 | 5 | 18 | 48 |
-| last180d | 2026-06-29 | 4 | 90 | 49 | 12 | 22 | 113 |
-| 360d | 2025-12-31 | 22 | 410 | 52 | 88 | 34 | 846 |
-| last720d | 2025-01-05 | 35 | 511 | 52 | 186 | 42 | 1185 |
+| 30d | 2026-11-28 | 0 | 7 | 25 | 0 | 7 | 9 |
+| last60d | 2026-10-29 | 0 | 15 | 35 | 1 | 15 | 15 |
+| 90d | 2026-09-29 | 1 | 38 | 46 | 5 | 19 | 47 |
+| last180d | 2026-07-01 | 4 | 88 | 51 | 11 | 23 | 106 |
+| 360d | 2026-01-02 | 22 | 410 | 54 | 87 | 35 | 846 |
+| last720d | 2025-01-07 | 35 | 512 | 54 | 186 | 43 | 1186 |
 
 ## Release 资产
 
@@ -71,6 +71,25 @@ x install xonsh
 |------|-----:|----------|
 | [xonsh-x86_64.AppImage](https://github.com/xonsh/xonsh/releases/download/0.25.0/xonsh-x86_64.AppImage) | 28.5 MiB | `other` |
 | [xonsh-x86_64.AppImage.sha256](https://github.com/xonsh/xonsh/releases/download/0.25.0/xonsh-x86_64.AppImage.sha256) | 88 B | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/xonsh) 上共有 **70** 个发行版报告此项目。**11** 个 ✅ 已是最新上游版本，**52** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.24.0` | ⚠️ outdated |
+| Debian 14 | `0.24.0` | ⚠️ outdated |
+| Debian 13 | `0.19.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.22.3` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.14.4` | ⚠️ outdated |
+| Arch | `0.25.0` | ✅ latest |
+| Homebrew | `0.25.0` | ✅ latest |
+| Fedora rawhide | `0.24.1` | ⚠️ outdated |
+| Nix unstable | `0.25.0` | ✅ latest |
+| Void | `0.23.1` | ⚠️ outdated |
+| Alpine edge | `0.23.6` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.24.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -81,4 +100,4 @@ xonsh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T05:58:22Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T06:43:09Z._
