@@ -14,13 +14,13 @@ x install xonsh
 
 ## Code insight
 
-Total: **134,002** lines of code across **446** files in the top 5 languages.
+Total: **134,004** lines of code across **446** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 90,627 | 7,770 | 18,180 | 344 |
+| Python | 90,627 | 7,771 | 18,180 | 344 |
 | Css | 23,617 | 467 | 2,968 | 23 |
-| ReStructuredText | 9,587 | 0 | 3,603 | 53 |
+| ReStructuredText | 9,589 | 0 | 3,603 | 53 |
 | Svg | 8,697 | 5 | 2 | 6 |
 | JavaScript | 396 | 154 | 75 | 20 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.25.0` (2026-10-22)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2027-01-01
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 9,726 · **Forks**: 780 · **Open issues**: 2,877 · **Contributors**: 355
+- **Stars**: 9,727 · **Forks**: 781 · **Open issues**: 2,880 · **Contributors**: 357
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 3109 · **Open PRs**: 62 · **Closed issues**: 2794 · **Open issues**: 83 · **Commits**: 12016
+- **Releases**: 147 · **Merged PRs**: 3110 · **Open PRs**: 62 · **Closed issues**: 2794 · **Open issues**: 86 · **Commits**: 12017
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 5 | 28 | 0 | 5 | 9 |
-| last60d | 2026-11-01 | 0 | 14 | 42 | 1 | 15 | 15 |
-| 90d | 2026-10-02 | 1 | 38 | 53 | 5 | 19 | 47 |
-| last180d | 2026-07-04 | 3 | 87 | 58 | 11 | 23 | 106 |
-| 360d | 2026-01-05 | 22 | 410 | 61 | 87 | 35 | 846 |
-| last720d | 2025-01-10 | 35 | 511 | 61 | 183 | 43 | 1186 |
+| 30d | 2026-12-02 | 0 | 6 | 28 | 0 | 8 | 11 |
+| last60d | 2026-11-02 | 0 | 13 | 42 | 1 | 17 | 17 |
+| 90d | 2026-10-03 | 1 | 39 | 53 | 5 | 22 | 49 |
+| last180d | 2026-07-05 | 3 | 87 | 58 | 11 | 26 | 108 |
+| 360d | 2026-01-06 | 22 | 411 | 61 | 87 | 38 | 848 |
+| last720d | 2025-01-11 | 35 | 512 | 61 | 183 | 46 | 1187 |
 
 ## Release assets
 
@@ -71,25 +71,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [xonsh-x86_64.AppImage](https://github.com/xonsh/xonsh/releases/download/0.25.0/xonsh-x86_64.AppImage) | 28.5 MiB | `other` |
 | [xonsh-x86_64.AppImage.sha256](https://github.com/xonsh/xonsh/releases/download/0.25.0/xonsh-x86_64.AppImage.sha256) | 88 B | `other` |
-
-## Distribution status
-
-Reported by **70** distros on [repology.org](https://repology.org/project/xonsh). **13** are ✅ on the latest upstream release, **50** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.24.0` | ⚠️ outdated |
-| Debian 14 | `0.24.0` | ⚠️ outdated |
-| Debian 13 | `0.19.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.22.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.14.4` | ⚠️ outdated |
-| Arch | `0.25.0` | ✅ latest |
-| Homebrew | `0.25.0` | ✅ latest |
-| Fedora rawhide | `0.24.1` | ⚠️ outdated |
-| Nix unstable | `0.25.0` | ✅ latest |
-| Void | `0.23.1` | ⚠️ outdated |
-| Alpine edge | `0.25.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.24.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -100,4 +81,4 @@ Install metadata for xonsh lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:29:05Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:59:47Z._
